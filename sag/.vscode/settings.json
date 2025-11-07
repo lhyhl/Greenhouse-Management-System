@@ -1,0 +1,19 @@
+{
+    "files.associations": {
+        "usr_code.h": "c",
+        "popup_window.h": "c",
+        "time_weather.h": "c",
+        "ui.h": "c",
+        "string.h": "c",
+        "stdio.h": "c",
+        "cjson.h": "c",
+        "locale.h": "c",
+        "ui_main_screen.h": "c",
+        "types.h": "c",
+        "unistd.h": "c",
+        "greenhouse_screen.h": "c",
+        "xstring": "c",
+        "weather_service.h": "c",
+        "errno.h": "c"
+    }
+}
